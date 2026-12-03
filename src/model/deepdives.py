@@ -44,6 +44,7 @@ class Warning(str, Enum):
     ELITE_THREAT = "Elite Threat"
     EXPLODER_INFESTATION = "Exploder Infestation"
     HAUNTED_CAVE = "Haunted Cave"
+    HIGH_GRAVITY = "High Gravity"
     LETHAL_ENEMIES = "Lethal Enemies"
     LOW_OXYGEN = "Low Oxygen"
     MACTERA_PLAGUE = "Mactera Plague"
@@ -54,6 +55,7 @@ class Warning(str, Enum):
     SWARMAGEDDON = "Swarmageddon"
     PIT_JAW_COLONY = "Pit Jaw Colony"
     SCRAB_NESTING_GROUNDS = "Scrab Nesting Grounds"
+    UNIDENTIFIED_WARNING = "Unidentified Warning"
 
 
 class Stage(BaseModel):
