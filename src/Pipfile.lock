@@ -1205,11 +1205,11 @@
     "develop": {
         "astroid": {
             "hashes": [
-                "sha256:2bcd0d02648a443a4b818c952c3550091989daefac3c12d3b83b2289482e0818",
-                "sha256:d515a105722b72098bbe82d430d65e635f742b6cbac3bdfaf8b7c188b87c5e39"
+                "sha256:0bd494e22eacc286a3bf37cc3b3e61bc99adc5c05dbf510c86fb66ef3d6ef74d",
+                "sha256:71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a"
             ],
-            "markers": "python_full_version >= '3.10.0'",
-            "version": "==4.3.4"
+            "markers": "python_full_version >= '3.11.0'",
+            "version": "==4.4.0"
         },
         "dill": {
             "hashes": [
@@ -1296,11 +1296,11 @@
         },
         "platformdirs": {
             "hashes": [
-                "sha256:1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
-                "sha256:96893d686e84e9e6f358a9ea41a8de544df66dbf2ba6cda250e7dc73acf85b9b"
+                "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d",
+                "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
             ],
             "markers": "python_version >= '3.11'",
-            "version": "==4.14.8"
+            "version": "==4.14.9"
         },
         "pluggy": {
             "hashes": [
@@ -1320,12 +1320,12 @@
         },
         "pylint": {
             "hashes": [
-                "sha256:4c9176dc6c9f1b98b742195f01899b290369d5a27b4b41d1014c17f2f96b26f1",
-                "sha256:b39fcc762ec4a7fe385d01b8e170fd996847297cdc0e3850bdda1435c74cfd95"
+                "sha256:37de19e5e6c853c832ca6e7a619cecf4ba595fd4e27a4bbc576e8f29a09dcd8d",
+                "sha256:e6f1b42eefe7ac926ea0eb50f9528466610e6d77144a3e32357b992aa1adc6d5"
             ],
             "index": "pypi",
             "markers": "python_full_version >= '3.10.0'",
-            "version": "==4.1.4"
+            "version": "==4.1.5"
         },
         "pytest": {
             "hashes": [
@@ -1347,11 +1347,11 @@
         },
         "tomlkit": {
             "hashes": [
-                "sha256:05562412163a3037b94497385fb7f9204c637bc605af7a48199e41cf2272f437",
-                "sha256:83e32755ba1d20d9340bd069ee97e9f6232ba2346b63ffcba425de01f7e327a6"
+                "sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1",
+                "sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==0.15.2"
+            "version": "==0.15.3"
         }
     }
 }
